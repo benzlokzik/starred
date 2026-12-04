@@ -175,6 +175,7 @@
 
 ## Go 
 
+- [gohugoio/hugo](https://github.com/gohugoio/hugo) - The world’s fastest framework for building websites.
 - [gabehf/Koito](https://github.com/gabehf/Koito) - Koito is a modern, themeable scrobbler that you can use with any program that scrobbles to a custom ListenBrainz URL
 - [idkmaybedeveloper/gpgcat](https://github.com/idkmaybedeveloper/gpgcat) - doin some shenanigans with gpg
 - [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) - simple terminal UI for git commands
@@ -225,6 +226,7 @@
 
 ## JavaScript 
 
+- [be5invis/Iosevka](https://github.com/be5invis/Iosevka) - Versatile typeface for code, from code.
 - [Magerko/google-unlocked](https://github.com/Magerko/google-unlocked) - Google search DMCA notice viewer for Firefox, Chrome and Edge with local ONNX captcha recognition
 - [dortania/OpenCore-Install-Guide](https://github.com/dortania/OpenCore-Install-Guide) - Repo for the OpenCore Install Guide
 - [hbkhsi/generative-canvas](https://github.com/hbkhsi/generative-canvas) - An interactive generative art application that creates various brush effects using p5.js.
@@ -266,6 +268,7 @@
 
 ## Kotlin 
 
+- [kawaiiDango/pano-scrobbler](https://github.com/kawaiiDango/pano-scrobbler) - Feature rich scrobbler for Windows, Linux & Android. Supports Last.fm, ListenBrainz, Libre.fm, Teal.fm & Pleroma. With regex edits, charts & Discord Rich Presence.
 - [idutvuk/GoMaf](https://github.com/idutvuk/GoMaf) - GoMaf - хелпер проведения профессиональной мафии на Android
 - [soupslurpr/BeauTyXT](https://github.com/soupslurpr/BeauTyXT) - Read, edit, and share plain text and Markdown.
 - [MeinAccount/renderLaTeXbot](https://github.com/MeinAccount/renderLaTeXbot) - 
@@ -477,6 +480,7 @@
 
 ## Rust 
 
+- [NotNite/eightyeightthirtyone](https://github.com/NotNite/eightyeightthirtyone) - Building a graph of the Internet, one button at a time
 - [tassak-dozu/todo-ultra-max](https://github.com/tassak-dozu/todo-ultra-max) - 
 - [rust-cross/cargo-xwin](https://github.com/rust-cross/cargo-xwin) - Cross compile Cargo project to Windows MSVC target with ease
 - [tola-rs/tola-ssg](https://github.com/tola-rs/tola-ssg) - Typst-based static site generator
@@ -641,7 +645,7 @@
 
 ## V 
 
-- [vlang/vinix](https://github.com/vlang/vinix) - Vinix is an effort to write a modern, fast, and useful operating system in the V programming language
+- [vinixorg/vinix](https://github.com/vinixorg/vinix) - Vinix is an effort to write a modern, fast, and useful operating system in the V programming language
 - [vlang/v](https://github.com/vlang/v) - Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in &lt;1s with zero library dependencies. Supports automatic C =&gt; V translation. https://vlang.io
 
 

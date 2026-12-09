@@ -1202,6 +1202,7 @@
 
 ## others 
 
+- [oldnaari/JetBrains-Mono-Armenian](https://github.com/oldnaari/JetBrains-Mono-Armenian) - 
 - [NotNite/eightyeightthirtyone](https://github.com/NotNite/eightyeightthirtyone) - Building a graph of the Internet, one button at a time
 - [Instrument/instrument-serif](https://github.com/Instrument/instrument-serif) - 
 - [Magerko/google-unlocked](https://github.com/Magerko/google-unlocked) - Google search DMCA notice viewer for Firefox, Chrome and Edge with local ONNX captcha recognition

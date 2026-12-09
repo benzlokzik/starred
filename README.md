@@ -302,6 +302,7 @@
 
 ## Others 
 
+- [oldnaari/JetBrains-Mono-Armenian](https://github.com/oldnaari/JetBrains-Mono-Armenian) - 
 - [Instrument/instrument-serif](https://github.com/Instrument/instrument-serif) - 
 - [agrism/books](https://github.com/agrism/books) - must read
 - [TodePond/GulfOfMexico](https://github.com/TodePond/GulfOfMexico) - perfect programming language

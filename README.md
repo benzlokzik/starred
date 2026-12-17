@@ -641,7 +641,7 @@
 - [KKKZOZ/tola-theme-nasapunk](https://github.com/KKKZOZ/tola-theme-nasapunk) - A blog theme for Tola, built on the NASApunk design.
 - [idutvuk/Typst-GOST-7.32-MIREA-TEMPLATE](https://github.com/idutvuk/Typst-GOST-7.32-MIREA-TEMPLATE) - Fork of f0rgenet/modern-g7-32 for providing universities template (including report template for RTU MIREA)
 - [SergeyGorchakov/russian-phd-thesis-template-typst](https://github.com/SergeyGorchakov/russian-phd-thesis-template-typst) - Шаблон русской кандидатской диссертации на языке разметки typst.
-- [glambrechts/slydst](https://github.com/glambrechts/slydst) - Create simple static slides with Typst
+- [glambrechts/slydst](https://github.com/glambrechts/slydst) - Create slides with Typst
 - [swaits-typst-packages/finely-crafted-cv](https://github.com/swaits-typst-packages/finely-crafted-cv) - Beautiful CV/Resume template for Typst
 - [typst-gost/modern-g7-32](https://github.com/typst-gost/modern-g7-32) - Автоматизированный Typst шаблон для оформления документов согласно ГОСТ 7.32-2017.
 - [micheledusi/Deckz](https://github.com/micheledusi/Deckz) - A Typst package for rendering poker-style cards and full decks.

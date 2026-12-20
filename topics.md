@@ -425,6 +425,7 @@
 
 ## claude-code 
 
+- [CommanderTvis/tereditor](https://github.com/CommanderTvis/tereditor) - Workbench where Claude Code and Codex manage worktrees that you can see and get worktree-aware LSP and IntelliJ navigation over MCP, in Ghostty terminals
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [ilyautov/humanizer-ru](https://github.com/ilyautov/humanizer-ru) - humanizer-ru: редактура русского текста для AI-агентов. Убирает канцелярит и шаблонные обороты, сверяет смысл и факты. 67 признаков, 21 жёсткий запрет, сканер, CLI, MCP и расширение Chrome. | Russian 
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
@@ -526,6 +527,7 @@
 
 ## csharp 
 
+- [CommanderTvis/tereditor](https://github.com/CommanderTvis/tereditor) - Workbench where Claude Code and Codex manage worktrees that you can see and get worktree-aware LSP and IntelliJ navigation over MCP, in Ghostty terminals
 - [kaitai-io/kaitai_struct](https://github.com/kaitai-io/kaitai_struct) - Kaitai Struct: declarative language to generate binary data parsers in C++ / C# / Go / Java / JavaScript / Lua / Nim / Perl / PHP / Python / Ruby / Rust
 - [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) - Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android
 - [supertone-oss-archive/supertonic](https://github.com/supertone-oss-archive/supertonic) - Lightning-Fast, On-Device, Multilingual TTS — running natively via ONNX.
@@ -642,6 +644,7 @@
 
 ## dotnet 
 
+- [CommanderTvis/tereditor](https://github.com/CommanderTvis/tereditor) - Workbench where Claude Code and Codex manage worktrees that you can see and get worktree-aware LSP and IntelliJ navigation over MCP, in Ghostty terminals
 - [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) - Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android
 
 ## downloader 
@@ -956,6 +959,7 @@
 
 ## kotlin 
 
+- [CommanderTvis/tereditor](https://github.com/CommanderTvis/tereditor) - Workbench where Claude Code and Codex manage worktrees that you can see and get worktree-aware LSP and IntelliJ navigation over MCP, in Ghostty terminals
 - [soupslurpr/BeauTyXT](https://github.com/soupslurpr/BeauTyXT) - Read, edit, and share plain text and Markdown.
 
 ## kubernetes 
@@ -1084,6 +1088,7 @@
 
 ## mcp 
 
+- [CommanderTvis/tereditor](https://github.com/CommanderTvis/tereditor) - Workbench where Claude Code and Codex manage worktrees that you can see and get worktree-aware LSP and IntelliJ navigation over MCP, in Ghostty terminals
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [upstash/context7](https://github.com/upstash/context7) - Context7 Platform -- Up-to-date docs for AI agents
 - [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.

@@ -1219,6 +1219,7 @@
 
 ## others 
 
+- [hackerembassy/xkring](https://github.com/hackerembassy/xkring) - A hackerspace webring
 - [mrx-31415/stash-curator](https://github.com/mrx-31415/stash-curator) - 
 - [oldnaari/JetBrains-Mono-Armenian](https://github.com/oldnaari/JetBrains-Mono-Armenian) - 
 - [NotNite/eightyeightthirtyone](https://github.com/NotNite/eightyeightthirtyone) - Building a graph of the Internet, one button at a time

@@ -1219,6 +1219,8 @@
 
 ## others 
 
+- [HeroesLament/newmodem](https://github.com/HeroesLament/newmodem) - Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem
+- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 - [hackerembassy/xkring](https://github.com/hackerembassy/xkring) - A hackerspace webring
 - [mrx-31415/stash-curator](https://github.com/mrx-31415/stash-curator) - 
 - [oldnaari/JetBrains-Mono-Armenian](https://github.com/oldnaari/JetBrains-Mono-Armenian) - 

@@ -65,6 +65,7 @@
 
 ## C 
 
+- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 - [keremimo/melodee](https://github.com/keremimo/melodee) - Custom firmware for M-VAVE FM-1
 - [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) - Display and control your Android device
 - [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) - BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency.
@@ -485,6 +486,7 @@
 
 ## Rust 
 
+- [HeroesLament/newmodem](https://github.com/HeroesLament/newmodem) - Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem
 - [NotNite/eightyeightthirtyone](https://github.com/NotNite/eightyeightthirtyone) - Building a graph of the Internet, one button at a time
 - [tassak-dozu/todo-ultra-max](https://github.com/tassak-dozu/todo-ultra-max) - 
 - [rust-cross/cargo-xwin](https://github.com/rust-cross/cargo-xwin) - Cross compile Cargo project to Windows MSVC target with ease
